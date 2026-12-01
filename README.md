@@ -4,9 +4,7 @@ A full-stack e-commerce application built with **Spring Boot, Spring Security, J
 
 Cartwell provides a customer shopping experience together with an admin console for catalog, inventory, orders, shipping, and coupons. The backend also demonstrates transactional order processing, pessimistic locking for inventory, payment callback idempotency, order status history, shipping tracking, and invoice generation.
 
-> **Project status:** Week 2 e-commerce project completed and verified through the main customer and admin flows.
 
----
 
 ## Features
 ## Screenshots
