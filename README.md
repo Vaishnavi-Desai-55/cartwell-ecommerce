@@ -9,6 +9,36 @@ Cartwell provides a customer shopping experience together with an admin console 
 ---
 
 ## Features
+## Screenshots
+
+### Customer Storefront
+
+![Shop Home](screenshots/01-shop-home.png)
+
+![Product Details](screenshots/02-product-details.png)
+
+### Shopping & Checkout
+
+![Cart](screenshots/03-cart.png)
+
+![Wishlist](screenshots/04-wishlist.png)
+
+![Checkout](screenshots/05-checkout.png)
+
+![Payment](screenshots/06-payment.png)
+
+### Orders & Tracking
+
+![Order Confirmation](screenshots/07-order-confirmation.png)
+
+![Order Tracking](screenshots/08-order-tracking.png)
+
+### Admin Panel
+
+![Admin Dashboard](screenshots/09-admin-dashboard.png)
+
+![Admin Orders and Shipping](screenshots/10-admin-orders.png)
+
 
 ### Customer
 
